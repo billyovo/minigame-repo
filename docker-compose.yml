@@ -19,6 +19,12 @@ services:
     restart: always
     ports:
       - 2081:2081
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs:
+      - /tmp
+      - /etc/nginx/conf.d:uid=101,gid=101
     networks:
       macvlan20:
         ipv4_address: 172.16.13.62
