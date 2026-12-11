@@ -23,6 +23,8 @@ services:
     networks:
       macvlan20:
         ipv4_address: 172.16.13.62
+    tmpfs:
+      - /tmp
 
   minigame-api:
     build:
