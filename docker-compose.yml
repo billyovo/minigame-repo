@@ -19,7 +19,6 @@ services:
     restart: always
     ports:
       - 2081:2081
-    read_only: true
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
     tmpfs:
